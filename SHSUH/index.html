@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarkShop: E-Commerce Anarchy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+    <div class="logo"><i class="fas fa-store"></i> DarkShop</div>
+    <ul class="nav-links">
+        <li><a href="#" data-section="home"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="#" data-section="products"><i class="fas fa-box-open"></i> Chaos Market</a></li>
+        <li><a href="#" data-section="orders"><i class="fas fa-list-alt"></i> Your Conquests</a></li>
+        <li><a href="#" data-section="wishlist"><i class="fas fa-heart"></i> Forbidden Wishlist</a></li>
+        <li><a href="#" data-section="reviews"><i class="fas fa-star"></i> Loud Opinions</a></li>
+        <li><a href="#" data-section="contact"><i class="fas fa-headset"></i> Rebel Support</a></li>
+        <li><a href="#" data-section="auth"><i class="fas fa-user"></i> Enter the Madness</a></li>
+    </ul>
+</nav>
+
+<!-- ===== SECTIONS ===== -->
+
+<!-- HOME SECTION -->
+<section id="home" class="section active">
+    <h1>Welcome to DarkShop: The Bazaar of Absurdities</h1>
+    <p>Where pixels meet rebellion, and your shopping cart becomes a weapon of choice.</p>
+    <button class="btn" data-section="products"><i class="fas fa-shopping-cart"></i> Summon Chaos</button>
+
+    <div class="product-list">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x150" alt="Product 1">
+            <h3>The Infinite Toaster</h3>
+            <p>$499 – toasts your bread until the heat death of the universe.</p>
+            <button><i class="fas fa-cart-plus"></i> Claim</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x150" alt="Product 2">
+            <h3>Quantum Rubber Duck</h3>
+            <p>$999 – it exists in all timelines and none at once.</p>
+            <button><i class="fas fa-cart-plus"></i> Capture</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x150" alt="Product 3">
+            <h3>Obsidian Sunglasses of Eternal Night</h3>
+            <p>$129 – look cooler than the void itself.</p>
+            <button><i class="fas fa-cart-plus"></i> Acquire</button>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS SECTION -->
+<section id="products" class="section">
+    <h1>Chaos Market</h1>
+    <div class="product-list">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x150" alt="Product 1">
+            <h3>Bag of Holding (But Actually)</h3>
+            <p>$199 – forget Tetris, store your existential dread instead.</p>
+            <button><i class="fas fa-cart-plus"></i> Seize</button>
+            <button><i class="fas fa-heart"></i> Add to Forbidden Wishlist</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x150" alt="Product 2">
+            <h3>Keyboard of Random Insults</h3>
+            <p>$59 – types brutally honest thoughts at 100 WPM.</p>
+            <button><i class="fas fa-cart-plus"></i> Snatch</button>
+            <button><i class="fas fa-heart"></i> Add to Forbidden Wishlist</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x150" alt="Product 3">
+            <h3>AI-Powered Fortune Cookie</h3>
+            <p>$19 – predicts mildly catastrophic life events.</p>
+            <button><i class="fas fa-cart-plus"></i> Acquire</button>
+            <button><i class="fas fa-heart"></i> Add to Forbidden Wishlist</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x150" alt="Product 4">
+            <h3>Self-Replicating Backpack</h3>
+            <p>$349 – carries itself, your responsibilities, and maybe your dignity.</p>
+            <button><i class="fas fa-cart-plus"></i> Seize</button>
+            <button><i class="fas fa-heart"></i> Add to Forbidden Wishlist</button>
+        </div>
+    </div>
+</section>
+
+<!-- ORDERS SECTION -->
+<section id="orders" class="section">
+    <h1>Your Conquests</h1>
+    <table class="orders-table">
+        <thead>
+            <tr>
+                <th>Artifact ID</th>
+                <th>Item</th>
+                <th>Status</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>#CHAOS001</td>
+                <td>Quantum Rubber Duck</td>
+                <td><i class="fas fa-check-circle" style="color:#00ff9f"></i> Exists</td>
+                <td>$999</td>
+            </tr>
+            <tr>
+                <td>#CHAOS002</td>
+                <td>Obsidian Sunglasses of Eternal Night</td>
+                <td><i class="fas fa-hourglass-half" style="color:#FFD700"></i> Awaiting Cosmic Approval</td>
+                <td>$129</td>
+            </tr>
+            <tr>
+                <td>#CHAOS003</td>
+                <td>Bag of Holding (But Actually)</td>
+                <td><i class="fas fa-times-circle" style="color:#FF5555"></i> Lost in Multiverse</td>
+                <td>$199</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- WISHLIST SECTION -->
+<section id="wishlist" class="section">
+    <h1>Forbidden Wishlist</h1>
+    <div class="product-list">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x150" alt="Product 1">
+            <h3>Keyboard of Random Insults</h3>
+            <p>$59 – sometimes your best friend, sometimes your worst enemy.</p>
+            <button><i class="fas fa-trash"></i> Obliterate</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x150" alt="Product 2">
+            <h3>Self-Replicating Backpack</h3>
+            <p>$349 – carries what you forgot existed.</p>
+            <button><i class="fas fa-trash"></i> Obliterate</button>
+        </div>
+    </div>
+</section>
+
+<!-- REVIEWS SECTION -->
+<section id="reviews" class="section">
+    <h1>Loud Opinions</h1>
+
+    <form id="review-form">
+        <input type="text" id="reviewer" placeholder="Your Nom de Chaos" required>
+        <textarea id="review-text" placeholder="Your Shouting Thoughts" required></textarea>
+        <button type="submit"><i class="fas fa-paper-plane"></i> Blast</button>
+    </form>
+
+    <div id="reviews-list">
+        <div class="review-card">
+            <strong>Zorgon the Merciless</strong>
+            <p>This Infinite Toaster has started a revolution in my kitchen. Five stars, obviously.</p>
+        </div>
+        <div class="review-card">
+            <strong>EchoPrime</strong>
+            <p>Quantum Rubber Duck simultaneously cheered me up and erased my taxes. Incredible.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CUSTOMER CARE SECTION -->
+<section id="contact" class="section">
+    <h1>Rebel Support</h1>
+    <div class="contact-info">
+        <p><i class="fas fa-envelope"></i> Signal Carrier: <span>chaos@darkshop.org</span></p>
+        <p><i class="fas fa-phone"></i> Cosmic Hotline: <span>+666 999 4242</span></p>
+        <p><i class="fas fa-map-marker-alt"></i> Location: <span>Behind the Digital Veil, Unknown Dimension</span></p>
+    </div>
+
+    <form id="contact-form">
+        <input type="text" placeholder="Name of the Unstoppable" required>
+        <input type="email" placeholder="Email of the Fearless" required>
+        <textarea placeholder="Message of Pure Chaos" required></textarea>
+        <button type="submit"><i class="fas fa-paper-plane"></i> Send Into the Void</button>
+    </form>
+</section>
+
+<!-- LOGIN / REGISTER SECTION -->
+<section id="auth" class="section">
+    <h1>Enter the Madness</h1>
+
+    <form id="login-form">
+        <h2>Login</h2>
+        <input type="email" placeholder="Email of the Chosen One" required>
+        <input type="password" placeholder="Secret Code of Eldritch Power" required>
+        <button type="submit"><i class="fas fa-sign-in-alt"></i> Unlock Chaos</button>
+    </form>
+
+    <form id="register-form">
+        <h2>Register</h2>
+        <input type="text" placeholder="Your Hero Alias" required>
+        <input type="email" placeholder="Email for Interdimensional Mail" required>
+        <input type="password" placeholder="Password of Doom" required>
+        <input type="password" placeholder="Confirm Password of Doom" required>
+        <button type="submit"><i class="fas fa-user-plus"></i> Become Legendary</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
